@@ -1,0 +1,5 @@
+calculator/
+│── app.py
+│── requirements.txt
+│── templates/
+    └── index.html
